@@ -160,10 +160,10 @@ export default function SambunganModule() {
             <Quiz id="sambungan" questions={QUIZ_SAMBUNGAN} title="Kuis Sambungan SMAW" />
             <div className="card flat" style={{ marginTop: 20, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap", justifyContent: "space-between" }}>
               <div>
-                <b>Modul berikutnya:</b> Inspeksi Visual (welding gauge & kriteria keberterimaan) — segera hadir.
+                <b>Modul berikutnya:</b> Inspeksi Visual (welding gauge &amp; kriteria keberterimaan).
               </div>
               <div style={{ display: "flex", gap: 8 }}>
-                <Link to="/modul" className="btn">🗺️ Peta modul</Link>
+                <Link to="/modul/inspeksi" className="btn primary">🔍 Inspeksi Visual →</Link>
                 <Link to="/standar" className="btn">📚 Peta Standar</Link>
               </div>
             </div>

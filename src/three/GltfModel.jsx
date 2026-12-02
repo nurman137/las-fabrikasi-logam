@@ -22,6 +22,7 @@ export default function GltfModel({
   onScene,
   compact = false,
   smooth = 0.18,
+  onModelClick,
 }) {
   const { scene, animations } = useGLTF(asset(`models/${file}`));
   const group = useRef();
@@ -75,7 +76,7 @@ export default function GltfModel({
   });
 
   return (
-    <group ref={group} scale={scale} position={position} rotation={rotation}>
+    <group ref={group} scale={scale} position={position} rotation={rotation} onClick={onModelClick}>
       <primitive object={scene} />
       {anchors.map((o) =>
         createPortal(

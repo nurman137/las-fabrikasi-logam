@@ -151,8 +151,18 @@ export const STANDARDS = {
     module: "sambungan",
     section: "prosedur",
   },
+  "iso-17637": {
+    code: "ISO 17637",
+    badge: "ISO\n17637",
+    title: "Pengujian Visual Las Fusi",
+    org: "International Organization for Standardization",
+    what: "Cara melakukan inspeksi visual: pencahayaan minimal 350 lx (disarankan 500 lx), mata ≤ 600 mm dari permukaan dengan sudut ≥ 30°, alat bantu (gauge, kaca pembesar), dan isi laporan.",
+    why: "Inspeksi visual adalah NDT pertama, termurah, dan paling sering dilakukan — sebelum, selama, dan sesudah pengelasan.",
+    module: "inspeksi",
+    section: "prosedur",
+  },
 };
 
-export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW" };
+export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual" };
 
-export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606"];
+export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637"];

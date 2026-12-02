@@ -299,3 +299,20 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--m
 .toggle { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; font-size: 0.92rem; }
 .toggle input { width: 18px; height: 18px; accent-color: var(--molten); }
 input[type="number"] { font: inherit; color: var(--text); background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; width: 80px; }
+
+/* ---------------------------------------------------------------- laporan VT */
+.rf-grid { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 12px; }
+.rf-field { display: inline-flex; flex-direction: column; gap: 4px; font-size: 0.85rem; }
+.rf-field span { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+textarea { font: inherit; color: var(--text); background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.tbl input[type="text"], .tbl select { padding: 6px 8px; font-size: 0.85rem; }
+@media print {
+  body { background: #fff !important; }
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; color: #000 !important; }
+  .print-area { position: absolute; left: 0; top: 0; width: 100%; background: #fff !important; border: 0; box-shadow: none; }
+  .print-area input, .print-area select, .print-area textarea { background: #fff !important; border: 1px solid #999 !important; }
+  .print-area .tbl-wrap { border-color: #999; }
+  .print-area .tbl th, .print-area .tbl td { border-color: #bbb; }
+  .no-print { display: none !important; }
+}

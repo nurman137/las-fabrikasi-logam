@@ -15,9 +15,10 @@ import model_joints  # noqa: E402
 import model_anatomy  # noqa: E402
 import model_weldmap  # noqa: E402
 import model_procedure  # noqa: E402
+import model_defects  # noqa: E402
 
 only = [a for a in sys.argv[1:] if not a.startswith("-") and not a.endswith(".py")]
-for mod in (model_holder, model_electrode, model_machine, model_joints, model_anatomy, model_weldmap, model_procedure):
+for mod in (model_holder, model_electrode, model_machine, model_joints, model_anatomy, model_weldmap, model_procedure, model_defects):
     name = mod.__name__.replace("model_", "")
     if only and name not in only:
         continue
