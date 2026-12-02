@@ -8,5 +8,5 @@ export const MODULES = [
   { id: "inspeksi", week: "Minggu 12", icon: "🔍", title: "Inspeksi Visual", desc: "Spesimen 3D berisi cacat, welding gauge virtual, ISO 5817, form laporan VT.", cpmk: 6, live: true },
   { id: "fcaw", week: "Minggu 13", icon: "🌀", title: "FCAW", desc: "Kawat berinti fluks, FCAW-G vs FCAW-S, polaritas, teknik drag, simulator.", cpmk: 7, live: true },
   { id: "gmaw", week: "Minggu 14–15", icon: "🔵", title: "GMAW", desc: "Mesin MIG 3D, mode transfer logam animasi, gas, ER70S-6, simulator, troubleshooting.", cpmk: 8, live: true },
-  { id: "gtaw", week: "Minggu 16", icon: "✨", title: "GTAW", desc: "Tungsten, polaritas & teknik TIG.", cpmk: 9 },
+  { id: "gtaw", week: "Minggu 16", icon: "✨", title: "GTAW", desc: "Torch TIG 3D, kode warna tungsten, polaritas DCEN/AC, teknik celup pengisi, simulator.", cpmk: 9, live: true },
 ];

@@ -191,8 +191,18 @@ export const STANDARDS = {
     module: "gmaw",
     section: "kawat",
   },
+  "aws-a5-12": {
+    code: "AWS A5.12 / ISO 6848",
+    badge: "AWS\nA5.12",
+    title: "Elektroda Tungsten",
+    org: "AWS / ISO",
+    what: "Klasifikasi tungsten berdasarkan oksida paduan & kode warna: EWP hijau (murni), EWTh-2 merah, EWLa-1.5 emas, EWLa-2 biru, EWCe-2 oranye (ISO WC20: abu-abu), EWZr-1 cokelat (ISO WZ8: putih).",
+    why: "Warna pita di ujung batang adalah satu-satunya cara cepat mengenali jenis tungsten di bengkel.",
+    module: "gtaw",
+    section: "tungsten",
+  },
 };
 
-export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual", fcaw: "FCAW", gmaw: "GMAW" };
+export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual", fcaw: "FCAW", gmaw: "GMAW", gtaw: "GTAW" };
 
-export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637", "aws-a5-20", "aws-a5-18", "iso-14175"];
+export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637", "aws-a5-20", "aws-a5-18", "iso-14175", "aws-a5-12"];

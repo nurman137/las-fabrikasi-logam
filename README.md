@@ -3,7 +3,7 @@
 Media pembelajaran mata kuliah **Las dan Fabrikasi Logam (KP 102)**, Program Studi Teknologi Rekayasa Konstruksi
 Perkapalan, Politeknik Negeri Batam. Isinya mengikuti RPS mata kuliah.
 
-Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4) **Welding Symbol** (minggu 7, CPMK 5), **Sambungan SMAW** (minggu 10–11, CPMK 4), **Inspeksi Visual** (minggu 12, CPMK 6), **FCAW** (minggu 13, CPMK 7), dan **GMAW** (minggu 14–15, CPMK 8).
+Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4) **Welding Symbol** (minggu 7, CPMK 5), **Sambungan SMAW** (minggu 10–11, CPMK 4), **Inspeksi Visual** (minggu 12, CPMK 6), **FCAW** (minggu 13, CPMK 7), **GMAW** (minggu 14–15, CPMK 8), dan **GTAW** (minggu 16, CPMK 9).
 
 - Animasi 3D pengelasan (busur, percikan, manik membara, terak dibersihkan)
 - Model 3D buatan Blender: rangkaian mesin las SMAW, stang las dengan animasi bongkar, elektroda cutaway,
@@ -22,6 +22,8 @@ Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4) **Welding Symbol*
 - FCAW & GMAW: mesin MIG 3D dengan animasi aliran kawat & gas (mode GMAW / FCAW-G / FCAW-S), torch MIG bisa
   dibongkar, kawat solid vs berinti fluks, dekoder AWS A5.18 / A5.20 + gas ISO 14175, animasi mode transfer logam
   dengan grafik arus, simulator CV (WFS, tegangan, CTWD, sudut, gas), troubleshooting, rubrik TK4, kuis
+- GTAW: animasi TIG dengan celup pengisi, torch TIG bisa dibongkar, tungsten berkode warna (AWS A5.12 / ISO 6848),
+  menggerinda tungsten, animasi polaritas DCEN/DCEP/AC, simulator TIG, rubrik TK5, kuis
 - Kartu standar yang bisa dikoleksi, glosarium ID↔EN, serta XP dan level (tersimpan di browser, tanpa login)
 
 ## Menjalankan
@@ -55,6 +57,7 @@ python blender/build_all.py machine         # bangun satu model saja
 | `model_weldmap.py` | `weld_map.glb` (panel geladak kapal + las W1–W6 untuk welding map) |
 | `model_defects.py` | `vt_specimen.glb` (spesimen butt joint dengan 9 cacat untuk inspeksi visual) |
 | `model_mig.py` | `mig_setup.glb` + `mig_paths.json`, `mig_gun.glb` (animasi bongkar), `wires.glb` |
+| `model_tig.py` | `tig_torch.glb` (animasi bongkar), `tungsten.glb` |
 | `model_procedure.py` | `butt_procedure.glb`, `tee_procedure.glb` + `procedure_steps.json` (animasi langkah pengelasan) |
 
 ## Struktur

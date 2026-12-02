@@ -171,9 +171,9 @@ export default function GmawModule() {
           <Section mod="gmaw" id="kuis" num="9" title="Uji cepat (Kuis 7)" lead="12 soal. Setiap jawaban benar memberi 10 XP." steps={["Uji"]}>
             <Quiz id="gmaw" questions={QUIZ_GMAW} title="Kuis GMAW" />
             <div className="card flat" style={{ marginTop: 20, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap", justifyContent: "space-between" }}>
-              <div><b>Modul berikutnya:</b> GTAW — Gas Tungsten Arc Welding (segera hadir).</div>
+              <div><b>Modul berikutnya:</b> GTAW — Gas Tungsten Arc Welding.</div>
               <div style={{ display: "flex", gap: 8 }}>
-                <Link to="/modul/fcaw" className="btn">🌀 FCAW</Link>
+                <Link to="/modul/gtaw" className="btn primary">✨ GTAW →</Link>
                 <Link to="/standar" className="btn">📚 Peta Standar</Link>
               </div>
             </div>
