@@ -21,6 +21,7 @@ export default function GltfModel({
   visible,
   onScene,
   compact = false,
+  smooth = 0.18,
 }) {
   const { scene, animations } = useGLTF(asset(`models/${file}`));
   const group = useRef();
@@ -48,22 +49,28 @@ export default function GltfModel({
     });
   }, [scene, visible]);
 
-  const clip = useMemo(() => animations[0], [animations]);
+  // Blender mengekspor satu klip per objek: semua klip diputar bersama pada waktu yang sama
+  const duration = useMemo(() => Math.max(0, ...animations.map((c) => c.duration)), [animations]);
+  const cur = useRef(0);
   useEffect(() => {
-    if (!clip || animTime === undefined) return;
-    const a = actions[clip.name];
-    if (!a) return;
-    a.play();
-    a.paused = true;
-    a.clampWhenFinished = true;
-  }, [actions, clip, animTime === undefined]);
+    if (!animations.length || animTime === undefined) return;
+    for (const c of animations) {
+      const a = actions[c.name];
+      if (!a) continue;
+      a.play();
+      a.paused = true;
+      a.clampWhenFinished = true;
+    }
+  }, [actions, animations, animTime === undefined]);
 
   useFrame(() => {
-    if (!clip || animTime === undefined) return;
-    const a = actions[clip.name];
-    if (!a) return;
-    const target = animTime * clip.duration;
-    a.time += (target - a.time) * 0.18;
+    if (!animations.length || animTime === undefined) return;
+    const target = animTime * duration;
+    cur.current = smooth >= 1 ? target : cur.current + (target - cur.current) * smooth;
+    for (const c of animations) {
+      const a = actions[c.name];
+      if (a) a.time = Math.min(cur.current, c.duration);
+    }
     mixer.update(0);
   });
 

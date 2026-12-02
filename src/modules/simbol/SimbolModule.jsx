@@ -54,7 +54,7 @@ export default function SimbolModule() {
       <div style={{ borderBottom: "1px solid var(--line)" }}>
         <div className="wrap grid2" style={{ alignItems: "center", padding: "26px 0" }}>
           <div>
-            <Link to="/" className="small">← Peta modul</Link>
+            <Link to="/modul" className="small">← Peta modul</Link>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap", margin: "12px 0" }}>
               <span className="pill molten">Minggu 7</span>
               <span className="pill">CPMK 5</span>
@@ -149,11 +149,11 @@ export default function SimbolModule() {
             <Quiz id="simbol" questions={QUIZ_SIMBOL} title="Kuis Welding Symbol" />
             <div className="card flat" style={{ marginTop: 20, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap", justifyContent: "space-between" }}>
               <div>
-                <b>Modul berikutnya:</b> Sambungan SMAW (tee-joint &amp; butt-joint) — segera hadir.
+                <b>Modul berikutnya:</b> Sambungan SMAW (tee-joint &amp; butt-joint).
                 <div className="small muted">Kembali ke SMAW untuk mengulang simulator, atau lihat koleksi kartu standar.</div>
               </div>
               <div style={{ display: "flex", gap: 8 }}>
-                <Link to="/modul/smaw" className="btn">⚡ SMAW</Link>
+                <Link to="/modul/sambungan" className="btn primary">🧩 Sambungan SMAW →</Link>
                 <Link to="/standar" className="btn">📚 Peta Standar</Link>
               </div>
             </div>

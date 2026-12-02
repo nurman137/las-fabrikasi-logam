@@ -30,7 +30,7 @@ export default function SmawModule() {
       <div style={{ position: "relative", borderBottom: "1px solid var(--line)" }}>
         <div className="wrap grid2" style={{ alignItems: "center", padding: "26px 0" }}>
           <div>
-            <Link to="/" className="small">← Peta modul</Link>
+            <Link to="/modul" className="small">← Peta modul</Link>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap", margin: "12px 0" }}>
               <span className="pill molten">Minggu 4–6</span>
               <span className="pill">CPMK 3 &amp; 4</span>

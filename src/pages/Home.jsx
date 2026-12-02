@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Stage from "../three/Stage.jsx";
 import HeroWeld from "../three/HeroWeld.jsx";
-import { MODULES } from "../data/modules.js";
+import ModuleGrid from "../components/ModuleGrid.jsx";
 import { STD_ORDER } from "../data/standards.js";
 import { levelOf, useProgress } from "../lib/progress.js";
 
@@ -90,27 +90,7 @@ export default function Home() {
       <section className="wrap" style={{ padding: "30px 0" }}>
         <h2>Peta Modul</h2>
         <p className="muted">Urutan modul mengikuti RPS. Setiap modul: Lihat → Bedah 3D → Simulasi → Kode &amp; Standar → Siap Praktik → Uji Cepat.</p>
-        <div className="modgrid">
-          {MODULES.map((m) =>
-            m.live ? (
-              <Link key={m.id} to={`/modul/${m.id}`} className="modcard live">
-                <div className="ic">{m.icon}</div>
-                <div className="wk">{m.week} · CPMK {m.cpmk}</div>
-                <h3>{m.title}</h3>
-                <p>{m.desc}</p>
-                <span className="pill molten">Buka modul →</span>
-              </Link>
-            ) : (
-              <div key={m.id} className="modcard soon" aria-disabled="true">
-                <div className="ic">{m.icon}</div>
-                <div className="wk">{m.week} · CPMK {m.cpmk}</div>
-                <h3>{m.title}</h3>
-                <p>{m.desc}</p>
-                <span className="pill">Segera hadir</span>
-              </div>
-            )
-          )}
-        </div>
+        <ModuleGrid />
       </section>
     </>
   );

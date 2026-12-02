@@ -55,8 +55,7 @@ export default function Layout({ children }) {
           </Link>
           <nav className="nav">
             <NavLink to="/" end>Beranda</NavLink>
-            <NavLink to="/modul/smaw">SMAW</NavLink>
-            <NavLink to="/modul/simbol">Simbol</NavLink>
+            <NavLink to="/modul">Modul</NavLink>
             <NavLink to="/standar">Standar</NavLink>
           </nav>
           <div className="xpchip" title={`Level: ${lv.name}${lv.next ? ` · ${lv.next.min - p.xp} XP lagi ke ${lv.next.name}` : ""}`}>

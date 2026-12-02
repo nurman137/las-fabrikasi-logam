@@ -121,8 +121,38 @@ export const STANDARDS = {
     module: "simbol",
     section: "sisi",
   },
+  "iso-9692": {
+    code: "ISO 9692-1",
+    badge: "ISO\n9692",
+    title: "Jenis Persiapan Sambungan (Bevel)",
+    org: "International Organization for Standardization",
+    what: "Rekomendasi bentuk alur untuk SMAW, MAG, TIG pada baja: alur I, V, X, U, bevel — lengkap dengan kisaran tebal pelat, sudut alur, root face, dan celah akar.",
+    why: "Titik awal memilih bevel sebelum ditetapkan di WPS.",
+    module: "sambungan",
+    section: "bevel",
+  },
+  "aws-d1-1": {
+    code: "AWS D1.1",
+    badge: "AWS\nD1.1",
+    title: "Structural Welding Code — Steel",
+    org: "American Welding Society",
+    what: "Kode las struktur baja: sambungan prakualifikasi, WPS, kualifikasi, toleransi fit-up, kualitas las ikat, dan kriteria inspeksi.",
+    why: "Contoh toleransi: misalignment butt ≤ 10 % tebal (maks. 3 mm); celah akar fillet > 2 mm → ukuran kaki ditambah sebesar celah.",
+    module: "sambungan",
+    section: "fitup",
+  },
+  "iso-9606": {
+    code: "ISO 9606-1",
+    badge: "ISO\n9606",
+    title: "Uji Kualifikasi Juru Las (Baja)",
+    org: "International Organization for Standardization",
+    what: "Mengatur uji juru las: benda uji pelat/pipa, butt (BW) atau fillet (FW), posisi (PA, PB, PF, ...), dan pemeriksaannya.",
+    why: "Benda uji butt V & tee fillet di praktikum ini mirip dengan benda uji sertifikasi juru las (dan uji juru las badan klasifikasi seperti BKI).",
+    module: "sambungan",
+    section: "prosedur",
+  },
 };
 
-export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol" };
+export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW" };
 
-export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553"];
+export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606"];
