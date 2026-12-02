@@ -347,6 +347,34 @@ def join(name, objs, parent=None):
     return link(obj, parent)
 
 
+def sweep_profile(name, profile_uv, p0, p1, U, V, material=None, parent=None, smooth_angle=30):
+    """Ekstrusi profil 2D (u, v) dari titik p0 ke p1. U & V = sumbu profil (vektor dunia)."""
+    p0, p1, U, V = Vector(p0), Vector(p1), Vector(U), Vector(V)
+    bm = bmesh.new()
+    a = [bm.verts.new(p0 + U * u + V * v) for u, v in profile_uv]
+    b = [bm.verts.new(p1 + U * u + V * v) for u, v in profile_uv]
+    n = len(profile_uv)
+    bm.faces.new(a[::-1])
+    bm.faces.new(b)
+    for i in range(n):
+        j = (i + 1) % n
+        bm.faces.new((a[i], a[j], b[j], b[i]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    obj = _new_obj(name, bm, material, parent)
+    shade_smooth(obj, smooth_angle)
+    return obj
+
+
+def fillet_profile(leg, bulge=0.12, n=10):
+    """Profil las sudut: sudut di (0,0), kaki sepanjang +u dan +v, muka sedikit cembung."""
+    pts = [(0.0, 0.0)]
+    for i in range(n + 1):
+        s = i / n
+        b = bulge * leg * math.sin(math.pi * s) * 0.707
+        pts.append((leg * (1 - s) + b, leg * s + b))
+    return pts
+
+
 # ---------------------------------------------------------- weld bead ----
 def bead(name, p0, p1, width, height, material, parent=None, ripple=0.55, up=(0, 0, 1),
          seg=18, rings=10, embed=0.35):

@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Callout, StdCard, Term } from "../../components/ui.jsx";
 import Quiz from "../../components/Quiz.jsx";
@@ -7,11 +6,12 @@ import { AnatomyViewer, HolderExplode, JointsViewer, PositionsViewer, SetupViewe
 import Stage from "../../three/Stage.jsx";
 import HeroWeld from "../../three/HeroWeld.jsx";
 import { QUIZ_SMAW } from "../../data/quiz-smaw.js";
-import { useProgress } from "../../lib/progress.js";
+import ModuleToc from "../../components/ModuleToc.jsx";
 import ArcDiagram from "./ArcDiagram.jsx";
 import Decoder from "./Decoder.jsx";
 import Simulator from "./Simulator.jsx";
-import { ProcessTemp, Section, StrikeAnim } from "./parts.jsx";
+import { ProcessTemp, StrikeAnim } from "./parts.jsx";
+import Section from "../../components/Section.jsx";
 
 const TOC = [
   ["kenalan", "Kenalan dengan SMAW"],
@@ -23,46 +23,6 @@ const TOC = [
   ["praktik", "Siap praktik"],
   ["kuis", "Uji cepat"],
 ];
-
-function Toc() {
-  const p = useProgress();
-  const [act, setAct] = useState("kenalan");
-  useEffect(() => {
-    const io = new IntersectionObserver(
-      (es) => es.forEach((e) => e.isIntersecting && setAct(e.target.id)),
-      { rootMargin: "-40% 0px -55% 0px" }
-    );
-    TOC.forEach(([id]) => {
-      const el = document.getElementById(id);
-      if (el) io.observe(el);
-    });
-    return () => io.disconnect();
-  }, []);
-  const done = TOC.filter(([id]) => p.visited[`smaw.${id}`]).length;
-  return (
-    <nav className="toc" aria-label="Daftar isi modul">
-      <div className="small muted">Progres modul</div>
-      <div className="progress">
-        <div style={{ width: `${(done / TOC.length) * 100}%` }} />
-      </div>
-      <ol>
-        {TOC.map(([id, t], i) => (
-          <li key={id}>
-            <a href={`#/modul/smaw`} onClick={(e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }); }} className={`${act === id ? "active" : ""} ${p.visited[`smaw.${id}`] ? "done" : ""}`}>
-              <span className="dot">{p.visited[`smaw.${id}`] ? "✓" : i + 1}</span>
-              {t}
-            </a>
-          </li>
-        ))}
-      </ol>
-      <div className="small muted" style={{ marginTop: 14 }}>
-        Kuis terbaik: <b>{p.quiz.smaw ?? "–"}</b>/{QUIZ_SMAW.length}
-        <br />
-        Simulator terbaik: <b>{p.sim.best || "–"}</b>
-      </div>
-    </nav>
-  );
-}
 
 export default function SmawModule() {
   return (
@@ -95,10 +55,10 @@ export default function SmawModule() {
       </div>
 
       <div className="wrap mod">
-        <Toc />
+        <ModuleToc mod="smaw" toc={TOC} quizLen={QUIZ_SMAW.length} extra={(p) => <>Simulator terbaik: <b>{p.sim.best || "–"}</b></>} />
         <div>
           {/* 1 ------------------------------------------------------------ */}
-          <Section id="kenalan" num="1" title="Kenalan dengan SMAW" lead="Apa itu SMAW, kapan dipakai, dan apa kelebihannya." steps={["Lihat", "Kode & Standar"]}>
+          <Section mod="smaw" id="kenalan" num="1" title="Kenalan dengan SMAW" lead="Apa itu SMAW, kapan dipakai, dan apa kelebihannya." steps={["Lihat", "Kode & Standar"]}>
             <p>
               Pada <Term k="smaw">SMAW</Term>, panas berasal dari <Term k="busur">busur listrik</Term> yang menyala di antara
               ujung <Term k="elektroda">elektroda terbungkus</Term> dan benda kerja. Busur melelehkan ujung elektroda dan
@@ -129,7 +89,7 @@ export default function SmawModule() {
           </Section>
 
           {/* 2 ------------------------------------------------------------ */}
-          <Section id="dasar" num="2" title="Dasar pengelasan" lead="Welding vs brazing vs soldering, jenis sambungan, bagian las, dan posisi pengelasan." steps={["Lihat", "Bedah 3D", "Kode & Standar"]}>
+          <Section mod="smaw" id="dasar" num="2" title="Dasar pengelasan" lead="Welding vs brazing vs soldering, jenis sambungan, bagian las, dan posisi pengelasan." steps={["Lihat", "Bedah 3D", "Kode & Standar"]}>
             <h3>a. Welding, brazing, atau soldering?</h3>
             <p>Ketiganya menyambung logam, tetapi berbeda pada <b>apa yang mencair</b>. Geser suhunya:</p>
             <ProcessTemp />
@@ -159,7 +119,7 @@ export default function SmawModule() {
           </Section>
 
           {/* 3 ------------------------------------------------------------ */}
-          <Section id="prinsip" num="3" title="Prinsip kerja SMAW" lead="Apa yang terjadi di dalam busur? Ketuk tiap bagian diagram." steps={["Lihat", "Bedah 3D"]}>
+          <Section mod="smaw" id="prinsip" num="3" title="Prinsip kerja SMAW" lead="Apa yang terjadi di dalam busur? Ketuk tiap bagian diagram." steps={["Lihat", "Bedah 3D"]}>
             <ArcDiagram />
             <Callout type="tip" title="Ingat 4 fungsi fluks">
               (1) Membentuk <b>gas pelindung</b>, (2) membentuk <b>terak</b> yang melindungi &amp; memperlambat pendinginan, (3)
@@ -168,7 +128,7 @@ export default function SmawModule() {
           </Section>
 
           {/* 4 ------------------------------------------------------------ */}
-          <Section id="peralatan" num="4" title="Peralatan & rangkaian listrik" lead="Ikuti aliran arus dari mesin ke busur dan kembali lagi. Coba ganti polaritasnya." steps={["Bedah 3D", "Simulasi"]}>
+          <Section mod="smaw" id="peralatan" num="4" title="Peralatan & rangkaian listrik" lead="Ikuti aliran arus dari mesin ke busur dan kembali lagi. Coba ganti polaritasnya." steps={["Bedah 3D", "Simulasi"]}>
             <SetupViewer />
             <Callout type="warn" title="Polaritas: SMAW berbeda dengan GTAW">
               Pada SMAW, <Term k="dcep">DCEP</Term> memberi penetrasi lebih dalam. Pada GTAW (TIG) justru <Term k="dcen">DCEN</Term>{" "}
@@ -180,7 +140,7 @@ export default function SmawModule() {
           </Section>
 
           {/* 5 ------------------------------------------------------------ */}
-          <Section id="elektroda" num="5" title="Kode elektroda (AWS A5.1)" lead="Setiap huruf dan angka di batang elektroda punya arti. Uraikan sendiri." steps={["Bedah 3D", "Kode & Standar"]}>
+          <Section mod="smaw" id="elektroda" num="5" title="Kode elektroda (AWS A5.1)" lead="Setiap huruf dan angka di batang elektroda punya arti. Uraikan sendiri." steps={["Bedah 3D", "Kode & Standar"]}>
             <Decoder />
             <StdCard id="aws-a5-1">
               Format umum <code>E XX Y Z</code>: <b>XX</b> = kekuatan tarik minimum (ksi), <b>Y</b> = posisi, <b>YZ</b> = jenis
@@ -198,7 +158,7 @@ export default function SmawModule() {
           </Section>
 
           {/* 6 ------------------------------------------------------------ */}
-          <Section id="simulator" num="6" title="Simulator manik las" lead="Atur arus, panjang busur, kecepatan, dan sudut. Lihat manik terbentuk dan temukan penyebab cacat." steps={["Simulasi", "Kode & Standar"]}>
+          <Section mod="smaw" id="simulator" num="6" title="Simulator manik las" lead="Atur arus, panjang busur, kecepatan, dan sudut. Lihat manik terbentuk dan temukan penyebab cacat." steps={["Simulasi", "Kode & Standar"]}>
             <Simulator />
             <Callout type="info" title="Model kualitatif">
               Simulator ini menunjukkan <i>kecenderungan</i> yang dialami di bengkel, bukan perhitungan fisika eksak. Hasil
@@ -209,7 +169,7 @@ export default function SmawModule() {
           </Section>
 
           {/* 7 ------------------------------------------------------------ */}
-          <Section id="praktik" num="7" title="Siap praktik di bengkel" lead="Langkah kerja Tes Kompetensi 2 — SMAW: pengelasan capping pada pelat." steps={["Siap Praktik", "Kode & Standar"]}>
+          <Section mod="smaw" id="praktik" num="7" title="Siap praktik di bengkel" lead="Langkah kerja Tes Kompetensi 2 — SMAW: pengelasan capping pada pelat." steps={["Siap Praktik", "Kode & Standar"]}>
             <div className="grid2">
               <div>
                 <h3>APD wajib</h3>
@@ -295,14 +255,17 @@ export default function SmawModule() {
           </Section>
 
           {/* 8 ------------------------------------------------------------ */}
-          <Section id="kuis" num="8" title="Uji cepat (Kuis 3 & 4)" lead="12 soal. Setiap jawaban benar memberi 10 XP." steps={["Uji"]}>
+          <Section mod="smaw" id="kuis" num="8" title="Uji cepat (Kuis 3 & 4)" lead="12 soal. Setiap jawaban benar memberi 10 XP." steps={["Uji"]}>
             <Quiz id="smaw" questions={QUIZ_SMAW} title="Kuis SMAW" />
             <div className="card flat" style={{ marginTop: 20, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap", justifyContent: "space-between" }}>
               <div>
-                <b>Modul berikutnya:</b> Welding Symbol (AWS A2.4 &amp; ISO 2553) — segera hadir.
+                <b>Modul berikutnya:</b> Welding Symbol (AWS A2.4 &amp; ISO 2553).
                 <div className="small muted">Lihat koleksi kartu standar kamu di halaman Peta Standar.</div>
               </div>
-              <Link to="/standar" className="btn">📚 Peta Standar</Link>
+              <div style={{ display: "flex", gap: 8 }}>
+                <Link to="/modul/simbol" className="btn primary">📐 Welding Symbol →</Link>
+                <Link to="/standar" className="btn">📚 Peta Standar</Link>
+              </div>
             </div>
           </Section>
         </div>

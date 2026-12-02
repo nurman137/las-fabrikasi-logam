@@ -4,6 +4,7 @@ import Layout from "./components/Layout.jsx";
 import Home from "./pages/Home.jsx";
 
 const Smaw = lazy(() => import("./modules/smaw/SmawModule.jsx"));
+const Simbol = lazy(() => import("./modules/simbol/SimbolModule.jsx"));
 const Standards = lazy(() => import("./pages/Standards.jsx"));
 const Lab = lazy(() => import("./pages/Lab.jsx"));
 
@@ -28,6 +29,7 @@ export default function App() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/modul/smaw" element={<Page><Smaw /></Page>} />
+                <Route path="/modul/simbol" element={<Page><Simbol /></Page>} />
                 <Route path="/standar" element={<Page><Standards /></Page>} />
                 <Route path="*" element={<Home />} />
               </Routes>

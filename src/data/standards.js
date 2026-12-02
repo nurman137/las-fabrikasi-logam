@@ -101,6 +101,28 @@ export const STANDARDS = {
     module: "smaw",
     section: "elektroda",
   },
+  "aws-a2-4": {
+    code: "AWS A2.4",
+    badge: "AWS\nA2.4",
+    title: "Simbol Las, Brazing & NDT (versi AWS)",
+    org: "American Welding Society",
+    what: "Aturan menggambar simbol las: garis referensi, panah, simbol dasar, ukuran, ekor. Simbol di BAWAH garis = sisi panah, di ATAS garis = sisi lain.",
+    why: "Dipakai pada gambar kerja proyek berbasis AWS (struktur baja, offshore, banyak galangan).",
+    module: "simbol",
+    section: "anatomi",
+  },
+  "iso-2553": {
+    code: "ISO 2553",
+    badge: "ISO\n2553",
+    title: "Simbol Las (versi ISO)",
+    org: "International Organization for Standardization",
+    what: "Sistem A memakai garis referensi ganda: simbol pada garis menerus = sisi panah, pada garis putus-putus = sisi lain. Ukuran fillet ditulis a (leher) atau z (kaki); proses ditulis dengan nomor ISO 4063 di ekor.",
+    why: "Umum pada gambar galangan Eropa & Asia (termasuk banyak proyek kapal di Indonesia).",
+    module: "simbol",
+    section: "sisi",
+  },
 };
 
-export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2"];
+export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol" };
+
+export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553"];

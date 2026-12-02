@@ -2,7 +2,7 @@
 import { useSyncExternalStore } from "react";
 
 const KEY = "lfl-progress-v1";
-const empty = { xp: 0, visited: {}, cards: {}, quiz: {}, checks: {}, sim: { best: 0 } };
+const empty = { xp: 0, visited: {}, cards: {}, quiz: {}, checks: {}, sim: { best: 0 }, awards: {} };
 
 function load() {
   try {
@@ -66,6 +66,15 @@ export const progress = {
       addXp(gain, `Kuis ${score}/${total}`);
       save();
     }
+  },
+  /** XP untuk latihan berulang, dibatasi `cap` total per kunci. */
+  award(key, n, why, cap = 50) {
+    const got = (state.awards || {})[key] || 0;
+    if (got >= cap) return;
+    const gain = Math.min(n, cap - got);
+    state = { ...state, awards: { ...(state.awards || {}), [key]: got + gain } };
+    addXp(gain, why);
+    save();
   },
   check(id, val) {
     state = { ...state, checks: { ...state.checks, [id]: val } };

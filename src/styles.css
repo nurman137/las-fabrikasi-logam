@@ -72,7 +72,7 @@ button { font: inherit; color: inherit; }
 .xpchip b { color: var(--molten2); }
 .xpchip .lvl { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--molten), #ffcf70); color: #1a0d00; font-weight: 800; font-size: 0.75rem; }
 @media (max-width: 760px) { .nav a { padding: 6px 8px; font-size: 0.85rem; } .brand small { display: none; } .xpchip span.t { display: none; } }
-@media (max-width: 520px) { .brand-name { display: none; } }
+@media (max-width: 520px) { .brand-name { display: none; } .topbar-in { gap: 8px; } .nav { gap: 0; } .nav a { padding: 6px 7px; font-size: 0.8rem; } .xpchip { padding: 4px 9px; } .xpchip .lvl { display: none; } }
 
 /* ---------------------------------------------------------------- generic */
 .card { background: linear-gradient(180deg, var(--panel), var(--bg2)); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
@@ -280,3 +280,22 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--m
 .flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.85rem; }
 .flow span { padding: 3px 9px; border-radius: 8px; background: var(--panel2); border: 1px solid var(--line); }
 .flow em { color: var(--molten2); font-style: normal; }
+
+/* ---------------------------------------------------------------- weld symbol */
+.weldsym { display: block; background: #f8fafc; border-radius: 12px; }
+.weldsym line, .weldsym path, .weldsym circle { stroke: #0f172a; stroke-width: 2.5; }
+.weldsym .fillstroke { fill: #0f172a; }
+.weldsym .sym-text { font: 700 17px var(--mono); fill: #0f172a; }
+.weldsym .sym-text.small { font-size: 14px; }
+.weldsym .sym-text.tiny { font-size: 11px; }
+.weldsym .sym-note { font: 600 12px var(--font); fill: #64748b; }
+.weldsym .sym-part { cursor: pointer; }
+.weldsym .sym-hl line, .weldsym .sym-hl path, .weldsym .sym-hl circle, .weldsym path.sym-hl { stroke: #ea580c; }
+.weldsym .sym-hl .fillstroke { fill: #ea580c; }
+.weldsym text.sym-hl, .weldsym .sym-hl text { fill: #ea580c; }
+.sentence { font-size: 1.05rem; padding: 14px 16px; border-radius: 12px; background: rgba(255, 122, 24, 0.08); border: 1px solid rgba(255, 122, 24, 0.35); }
+.formrow { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
+.formrow label.lbl { font-size: 0.8rem; color: var(--muted); min-width: 90px; }
+.toggle { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; font-size: 0.92rem; }
+.toggle input { width: 18px; height: 18px; accent-color: var(--molten); }
+input[type="number"] { font: inherit; color: var(--text); background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; width: 80px; }

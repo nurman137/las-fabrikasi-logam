@@ -3,7 +3,7 @@
 Media pembelajaran mata kuliah **Las dan Fabrikasi Logam (KP 102)**, Program Studi Teknologi Rekayasa Konstruksi
 Perkapalan, Politeknik Negeri Batam. Isinya mengikuti RPS mata kuliah.
 
-Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4).
+Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4) dan **Welding Symbol** (minggu 7, CPMK 5).
 
 - Animasi 3D pengelasan (busur, percikan, manik membara, terak dibersihkan)
 - Model 3D buatan Blender: rangkaian mesin las SMAW, stang las dengan animasi bongkar, elektroda cutaway,
@@ -13,6 +13,8 @@ Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4).
 - Dekoder kode elektroda AWS A5.1 ↔ ISO 2560
 - Simulator manik las (arus, panjang busur, kecepatan, sudut) dengan diagnosis cacat menurut ISO 6520-1
 - Checklist praktik, rubrik Tes Kompetensi 2, dan kuis 12 soal
+- Welding Symbol: anatomi simbol AWS A2.4 & ISO 2553, Symbol Builder dengan model 3D sambungan, latihan baca
+  simbol acak, welding map panel geladak kapal (model Blender) dengan las W1–W6, kuis 12 soal
 - Kartu standar yang bisa dikoleksi, glosarium ID↔EN, serta XP dan level (tersimpan di browser, tanpa login)
 
 ## Menjalankan
@@ -43,6 +45,7 @@ python blender/build_all.py machine         # bangun satu model saja
 | `model_electrode.py` | `electrode.glb` (cutaway E7018) |
 | `model_joints.py` | `joints.glb` (butt, tee, lap, corner, edge) |
 | `model_anatomy.py` | `anatomy.glb` (potongan fillet & butt: logam las, HAZ, logam induk) |
+| `model_weldmap.py` | `weld_map.glb` (panel geladak kapal + las W1–W6 untuk welding map) |
 
 ## Struktur
 

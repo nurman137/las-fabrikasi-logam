@@ -1,5 +1,5 @@
 import { Suspense, useEffect, useRef, useState } from "react";
-import { Canvas } from "@react-three/fiber";
+import { Canvas, useThree } from "@react-three/fiber";
 import { ContactShadows, Environment, Lightformer, OrbitControls, Html, useProgress } from "@react-three/drei";
 import * as THREE from "three";
 
@@ -36,6 +36,21 @@ export function StudioLights({ intensity = 1, warm = false }) {
       </Environment>
     </>
   );
+}
+
+/** Di layar sempit (HP potret), mundurkan kamera agar model tetap muat. */
+function FitAspect({ target }) {
+  const { camera, size } = useThree();
+  useEffect(() => {
+    const aspect = size.width / size.height;
+    if (aspect >= 1.55) return;
+    const k = Math.min(2.2, 1.55 / aspect);
+    const t = new THREE.Vector3(...target);
+    camera.position.sub(t).multiplyScalar(k).add(t);
+    camera.updateProjectionMatrix();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  return null;
 }
 
 function useReducedMotion() {
@@ -90,6 +105,7 @@ export default function Stage({
           onCreated?.(s);
         }}
       >
+        <FitAspect target={target} />
         <StudioLights warm={warm} />
         <Suspense fallback={<Loader />}>
           {children}

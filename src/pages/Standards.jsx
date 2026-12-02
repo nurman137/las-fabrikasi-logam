@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { STANDARDS, STD_ORDER } from "../data/standards.js";
+import { MODULE_NAMES, STANDARDS, STD_ORDER } from "../data/standards.js";
 import { GLOSSARY } from "../data/glossary.js";
 import { useProgress } from "../lib/progress.js";
 
@@ -36,7 +36,7 @@ export default function Standards() {
                 </>
               ) : (
                 <p className="small muted" style={{ margin: "10px 0 0" }}>
-                  Temukan di <Link to={`/modul/${s.module}`}>modul SMAW</Link> bagian “{s.section}”.
+                  Temukan di <Link to={`/modul/${s.module}`}>modul {MODULE_NAMES[s.module]}</Link> bagian “{s.section}”.
                 </p>
               )}
             </div>
