@@ -6,7 +6,7 @@ import { progress } from "../../lib/progress.js";
 import { DEFAULTS, diagnose, ELECTRODES, simulate } from "./simModel.js";
 
 /** Penampang melintang manik (SVG) — 1 mm = 14 px */
-function XSection({ r }) {
+export function XSection({ r }) {
   const S = 14;
   const cx = 210;
   const top = 105;

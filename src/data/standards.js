@@ -161,8 +161,38 @@ export const STANDARDS = {
     module: "inspeksi",
     section: "prosedur",
   },
+  "aws-a5-18": {
+    code: "AWS A5.18 / A5.18M",
+    badge: "AWS\nA5.18",
+    title: "Kawat & Batang Las Baja Karbon untuk GMAW/GTAW",
+    org: "American Welding Society",
+    what: "Klasifikasi kawat solid (ER70S-2, -3, -6, ...) dan metal-cored (E70C-6M). Padanan ISO: ISO 14341.",
+    why: "ER70S-6 adalah kawat GMAW paling umum di galangan & bengkel — termasuk di bengkel praktik ini.",
+    module: "gmaw",
+    section: "kawat",
+  },
+  "aws-a5-20": {
+    code: "AWS A5.20 / A5.20M",
+    badge: "AWS\nA5.20",
+    title: "Kawat Berinti Fluks Baja Karbon (FCAW)",
+    org: "American Welding Society",
+    what: "Klasifikasi kawat tubular: E71T-1C/-1M (dengan gas), E71T-11, E71T-8 (self-shielded), dll. Padanan ISO: ISO 17632.",
+    why: "Digit setelah T menentukan perlu gas atau tidak dan polaritasnya — salah pasang polaritas = las buruk.",
+    module: "fcaw",
+    section: "kawat",
+  },
+  "iso-14175": {
+    code: "ISO 14175",
+    badge: "ISO\n14175",
+    title: "Gas Pelindung untuk Pengelasan",
+    org: "International Organization for Standardization",
+    what: "Kode gas: I1 = 100% Ar, C1 = 100% CO₂, M21 = Ar + 15–25% CO₂, M20 = Ar + 5–15% CO₂, dan lainnya.",
+    why: "Kode gas tercantum di WPS & klasifikasi kawat (mis. huruf C/M pada E71T-1C/-1M).",
+    module: "gmaw",
+    section: "kawat",
+  },
 };
 
-export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual" };
+export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual", fcaw: "FCAW", gmaw: "GMAW" };
 
-export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637"];
+export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637", "aws-a5-20", "aws-a5-18", "iso-14175"];

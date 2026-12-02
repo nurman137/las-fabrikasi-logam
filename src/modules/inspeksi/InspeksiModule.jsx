@@ -149,10 +149,10 @@ export default function InspeksiModule() {
             <Quiz id="inspeksi" questions={QUIZ_INSPEKSI} title="Kuis Inspeksi Visual" />
             <div className="card flat" style={{ marginTop: 20, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap", justifyContent: "space-between" }}>
               <div>
-                <b>Modul berikutnya:</b> FCAW — Flux Cored Arc Welding (segera hadir).
+                <b>Modul berikutnya:</b> FCAW — Flux Cored Arc Welding.
               </div>
               <div style={{ display: "flex", gap: 8 }}>
-                <Link to="/modul" className="btn">🗺️ Peta modul</Link>
+                <Link to="/modul/fcaw" className="btn primary">🌀 FCAW →</Link>
                 <Link to="/standar" className="btn">📚 Peta Standar</Link>
               </div>
             </div>
