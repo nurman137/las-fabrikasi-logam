@@ -1,0 +1,40 @@
+import { lazy, Suspense } from "react";
+import { HashRouter, Route, Routes } from "react-router-dom";
+import Layout from "./components/Layout.jsx";
+import Home from "./pages/Home.jsx";
+
+const Smaw = lazy(() => import("./modules/smaw/SmawModule.jsx"));
+const Standards = lazy(() => import("./pages/Standards.jsx"));
+const Lab = lazy(() => import("./pages/Lab.jsx"));
+
+function Page({ children }) {
+  return (
+    <Suspense fallback={<div className="wrap" style={{ padding: 60 }}>Memuat…</div>}>
+      {children}
+    </Suspense>
+  );
+}
+
+// HashRouter: aman di hosting statis apa pun (tanpa pengaturan rewrite server)
+export default function App() {
+  return (
+    <HashRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+      <Routes>
+        <Route path="/lab" element={<Page><Lab /></Page>} />
+        <Route
+          path="*"
+          element={
+            <Layout>
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/modul/smaw" element={<Page><Smaw /></Page>} />
+                <Route path="/standar" element={<Page><Standards /></Page>} />
+                <Route path="*" element={<Home />} />
+              </Routes>
+            </Layout>
+          }
+        />
+      </Routes>
+    </HashRouter>
+  );
+}
