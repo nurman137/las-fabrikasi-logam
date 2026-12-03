@@ -1,0 +1,81 @@
+// Kuis modul Inspeksi Visual (RPS minggu 12)
+export const QUIZ_INSPEKSI = [
+  {
+    q: "Menurut ISO 17637, pencahayaan minimum pada permukaan yang diinspeksi visual adalah…",
+    opts: ["100 lx", "350 lx (disarankan 500 lx)", "1000 lx", "Tidak diatur"],
+    a: 1,
+    why: "ISO 17637 mensyaratkan minimal 350 lx dan menyarankan 500 lx. Mata ≤ 600 mm dari permukaan dengan sudut ≥ 30°.",
+    std: "ISO 17637",
+  },
+  {
+    q: "Kapan inspeksi visual sebaiknya dilakukan?",
+    opts: ["Hanya setelah las selesai", "Sebelum, selama, dan sesudah pengelasan", "Hanya bila ada keluhan", "Setelah radiografi"],
+    a: 1,
+    why: "Sebelum: cek bevel, celah, kebersihan. Selama: cek tiap pass & pembersihan terak. Sesudah: cek cacat permukaan & ukuran las.",
+  },
+  {
+    q: "Cacat yang TIDAK diterima pada semua tingkat mutu ISO 5817 adalah…",
+    opts: ["Spatter kecil", "Retak", "Penguat 1 mm", "Undercut 0,2 mm pada pelat 10 mm"],
+    a: 1,
+    why: "Retak (kelompok 100) tidak diterima di tingkat B, C, maupun D.",
+    std: "ISO 5817",
+  },
+  {
+    q: "Tingkat mutu ISO 5817 yang paling ketat adalah…",
+    opts: ["A", "B", "C", "D"],
+    a: 1,
+    why: "B = ketat, C = menengah, D = moderat. Tidak ada tingkat A.",
+    std: "ISO 5817",
+  },
+  {
+    q: "Alat yang dipakai untuk mengukur tinggi penguat dan kedalaman undercut adalah…",
+    opts: ["Jangka sorong biasa", "Bridge cam gauge (Cambridge gauge)", "Ampere meter", "Termometer"],
+    a: 1,
+    why: "Bridge cam gauge mengukur tinggi penguat, kedalaman undercut, misalignment, sudut bevel, dan ukuran fillet.",
+  },
+  {
+    q: "Pada pengukuran dengan fillet gauge, bilah yang “pas” adalah yang…",
+    opts: ["Paling besar", "Menyentuh pelat badan dan kaki las sekaligus", "Menyentuh puncak muka las", "Paling kecil"],
+    a: 1,
+    why: "Bilah yang pas menyentuh kedua pelat tepat di kaki las. Ukuran pada bilah itu adalah ukuran kaki fillet.",
+  },
+  {
+    q: "Penyebab paling umum undercut adalah…",
+    opts: ["Arus terlalu rendah", "Arus terlalu tinggi / busur panjang / jalan terlalu cepat", "Elektroda terlalu kering", "Pelat terlalu bersih"],
+    a: 1,
+    why: "Panas berlebih menggerus logam induk di kaki las tanpa terisi kembali.",
+    std: "ISO 6520-1",
+  },
+  {
+    q: "Arc strike (bekas busur) di luar area las berbahaya karena…",
+    opts: ["Hanya merusak cat", "Dapat membentuk lapisan keras & retak mikro", "Menambah kekuatan pelat", "Tidak berbahaya sama sekali"],
+    a: 1,
+    why: "Pemanasan & pendinginan sangat cepat membentuk struktur keras yang rawan retak. Digerinda lalu diperiksa.",
+  },
+  {
+    q: "Retak kawah (crater crack) dicegah dengan cara…",
+    opts: ["Memutus busur secepat mungkin", "Mengisi kawah: berhenti sejenak atau ayun balik sebelum memutus busur", "Memperbesar arus di akhir", "Menyemprot air"],
+    a: 1,
+    why: "Kawah yang tidak diisi menyusut membentuk cekungan dan retak bintang.",
+  },
+  {
+    q: "Pelat 10 mm, tingkat mutu C. Undercut terukur 0,7 mm. Keputusannya…",
+    opts: ["Diterima", "Ditolak", "Tergantung warna las", "Tidak perlu diukur"],
+    a: 1,
+    why: "Batas tingkat C: h ≤ 0,1·t = 1 mm, tetapi maksimal 0,5 mm → 0,7 mm ditolak.",
+    std: "ISO 5817",
+  },
+  {
+    q: "Butt joint dengan lebar manik b = 14 mm, tingkat mutu C. Batas tinggi penguat adalah…",
+    opts: ["1 mm", "3,1 mm", "7 mm", "14 mm"],
+    a: 1,
+    why: "h ≤ 1 mm + 0,15·b = 1 + 2,1 = 3,1 mm (maks. 7 mm).",
+    std: "ISO 5817",
+  },
+  {
+    q: "Pada rubrik Tes Kompetensi 3 (RPS), bagian dengan bobot terbesar adalah…",
+    opts: ["K3", "Prosedur inspeksi visual", "Kriteria keberterimaan", "Kemampuan penyampaian"],
+    a: 1,
+    why: "Prosedur inspeksi visual 50%, K3 20%, kriteria keberterimaan 20%, penyampaian 10%.",
+  },
+];

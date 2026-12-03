@@ -1,0 +1,147 @@
+// Kuis 6 (FCAW, minggu 13) & Kuis 7 (GMAW, minggu 14–15)
+export const QUIZ_FCAW = [
+  {
+    q: "Nomor proses ISO 4063 untuk FCAW dengan gas pelindung dan FCAW self-shielded adalah…",
+    opts: ["136 dan 114", "135 dan 111", "141 dan 131", "111 dan 136"],
+    a: 0,
+    why: "136 = FCAW dengan gas aktif (FCAW-G), 114 = kawat berinti fluks tanpa gas (FCAW-S). 135 = MAG kawat solid.",
+    std: "ISO 4063",
+  },
+  {
+    q: "Pada kode E71T-1C, angka “7” berarti…",
+    opts: ["Diameter 0,7 mm", "Kekuatan tarik min. 70 ksi (≈ 490 MPa)", "Posisi ke-7", "7% fluks"],
+    a: 1,
+    why: "Pada A5.20 kekuatan tarik ditulis SATU digit × 10 ksi. Bandingkan dengan E7018 (SMAW) yang memakai dua digit.",
+    std: "AWS A5.20",
+  },
+  {
+    q: "Digit “1” setelah E7 pada E71T-1C menunjukkan…",
+    opts: ["Satu pass saja", "Semua posisi", "Hanya posisi datar", "Gas argon"],
+    a: 1,
+    why: "0 = datar & fillet horizontal; 1 = semua posisi.",
+    std: "AWS A5.20",
+  },
+  {
+    q: "Huruf “C” di akhir E71T-1C berarti kawat diklasifikasikan dengan gas…",
+    opts: ["Campuran Ar/CO₂", "100% CO₂", "Argon murni", "Tanpa gas"],
+    a: 1,
+    why: "C = 100% CO₂ (ISO 14175 C1); M = campuran 75–80% Ar + CO₂ (M21).",
+    std: "ISO 14175",
+  },
+  {
+    q: "Kawat E71T-11 adalah kawat…",
+    opts: ["Self-shielded, umumnya DCEN", "Dengan gas CO₂, DCEP", "Kawat solid", "Untuk aluminium"],
+    a: 0,
+    why: "T-11 tidak memakai gas eksternal dan umumnya dilas dengan polaritas DCEN (torch negatif).",
+    std: "AWS A5.20",
+  },
+  {
+    q: "Teknik sudut torch yang benar untuk FCAW adalah…",
+    opts: ["Dorong (push) 20°", "Tarik (drag) ± 10–20°", "Selalu tegak lurus", "Bebas"],
+    a: 1,
+    why: "Ada terak → tarik (“if there's slag, you drag”), agar terak tidak terdorong ke depan kawah dan terperangkap.",
+  },
+  {
+    q: "Drive roll yang sesuai untuk kawat berinti fluks adalah…",
+    opts: ["Alur U halus", "Alur V bergerigi (knurled)", "Alur V halus dengan tekanan maksimum", "Tanpa alur"],
+    a: 1,
+    why: "Kawat tubular lebih lunak; alur bergerigi menggigit tanpa perlu tekanan besar yang bisa memipihkan kawat.",
+  },
+  {
+    q: "Keunggulan FCAW-S dibanding GMAW di lapangan adalah…",
+    opts: ["Tanpa terak", "Tahan angin karena tidak bergantung pada gas eksternal", "Selalu lebih murah kawatnya", "Tidak perlu APD"],
+    a: 1,
+    why: "Perlindungan berasal dari fluks di dalam kawat, sehingga tidak mudah tertiup angin — cocok untuk pekerjaan luar ruangan.",
+  },
+  {
+    q: "Mesin untuk GMAW/FCAW umumnya bersifat…",
+    opts: ["Arus konstan (CC)", "Tegangan konstan (CV)", "AC saja", "Arus searah tanpa pengaturan"],
+    a: 1,
+    why: "Mesin CV: juru las menyetel tegangan, sedangkan arus mengikuti kecepatan kawat (WFS). SMAW memakai mesin CC.",
+  },
+  {
+    q: "Pada FCAW-G, debit gas yang umum untuk nozzle standar adalah…",
+    opts: ["2–4 L/menit", "± 12–18 L/menit", "40–50 L/menit", "Tidak perlu gas"],
+    a: 1,
+    why: "Terlalu kecil → udara masuk (porositas); terlalu besar → aliran turbulen yang menyedot udara.",
+  },
+];
+
+export const QUIZ_GMAW = [
+  {
+    q: "Nomor ISO 4063 untuk GMAW dengan gas aktif (MAG) adalah…",
+    opts: ["131", "135", "141", "111"],
+    a: 1,
+    why: "135 = MAG (gas aktif: CO₂/Ar-CO₂, baja). 131 = MIG (gas inert, mis. aluminium dengan argon).",
+    std: "ISO 4063",
+  },
+  {
+    q: "Pada ER70S-6, huruf “R” berarti…",
+    opts: ["Rutil", "Rod: bisa juga dipakai sebagai batang pengisi GTAW", "Reverse polarity", "Roll"],
+    a: 1,
+    why: "ER = Electrode or Rod. Kawat yang sama bisa dipotong menjadi batang pengisi TIG.",
+    std: "AWS A5.18",
+  },
+  {
+    q: "Angka “6” pada ER70S-6 menunjukkan…",
+    opts: ["Diameter 0,6 mm", "Kelompok komposisi kimia dengan Mn & Si tinggi", "Posisi 6G", "Gas nomor 6"],
+    a: 1,
+    why: "S-6 memiliki deoksidator Mn & Si tinggi sehingga toleran terhadap mill scale dan karat tipis.",
+    std: "AWS A5.18",
+  },
+  {
+    q: "Mode transfer yang cocok untuk pelat tipis dan semua posisi adalah…",
+    opts: ["Spray", "Short circuit", "Globular", "Submerged"],
+    a: 1,
+    why: "Short circuit memakai tegangan & arus rendah: masukan panas kecil, kawah kecil, bisa di semua posisi.",
+  },
+  {
+    q: "Mode spray transfer membutuhkan…",
+    opts: ["100% CO₂ dan tegangan rendah", "Gas kaya argon dan arus di atas arus transisi", "Mesin CC", "Kawat berinti fluks self-shielded"],
+    a: 1,
+    why: "Spray hanya terjadi dengan gas kaya argon (± ≥ 80% Ar) pada arus & tegangan tinggi. Dengan 100% CO₂ yang terjadi adalah globular.",
+  },
+  {
+    q: "Pada mesin CV, menaikkan kecepatan kawat (WFS) akan…",
+    opts: ["Menurunkan arus", "Menaikkan arus & laju deposisi", "Tidak berpengaruh", "Mengubah polaritas"],
+    a: 1,
+    why: "Arus mengikuti WFS. Tegangan lalu diseimbangkan agar panjang busur tepat.",
+  },
+  {
+    q: "Tegangan terlalu rendah untuk WFS yang dipakai menyebabkan…",
+    opts: ["Busur panjang & undercut", "Kawat menumbuk (stubbing) & spatter kasar", "Porositas akibat gas", "Las terlalu rata"],
+    a: 1,
+    why: "Kawat datang lebih cepat daripada yang bisa dilelehkan busur, sehingga kawat menumbuk benda kerja.",
+  },
+  {
+    q: "Penyebab porositas yang KHAS pada GMAW adalah…",
+    opts: ["Elektroda lembap", "Gas pelindung terganggu: angin, debit salah, nozzle tersumbat spatter", "Arus terlalu rendah", "Sudut tarik"],
+    a: 1,
+    why: "Seluruh perlindungan GMAW berasal dari gas. Angin > ± 2 m/s, debit salah, atau nozzle kotor membuat udara masuk.",
+  },
+  {
+    q: "Kawat kusut membentuk sarang di drive roll (birdnesting) biasanya karena…",
+    opts: ["Tegangan terlalu tinggi", "Hambatan di liner/contact tip atau tekanan roll terlalu besar", "Gas terlalu banyak", "Klem massa longgar"],
+    a: 1,
+    why: "Kawat terdorong tetapi tersendat di depan (liner kotor/terlipat, tip salah ukuran/tersumbat), sehingga menumpuk di roll.",
+  },
+  {
+    q: "Gas 100% argon (I1) untuk GMAW baja karbon…",
+    opts: ["Paling baik", "Tidak disarankan: busur tidak stabil & manik buruk", "Wajib untuk short circuit", "Sama saja dengan CO₂"],
+    a: 1,
+    why: "Baja karbon butuh sedikit gas aktif (CO₂/O₂) untuk menstabilkan busur & membasahi manik. Argon murni dipakai untuk GTAW dan MIG aluminium.",
+    std: "ISO 14175",
+  },
+  {
+    q: "Sudut dorong (push) pada GMAW menghasilkan…",
+    opts: ["Penetrasi lebih dalam & manik sempit", "Manik lebih rata-lebar, penetrasi sedikit lebih dangkal, kawah terlihat jelas", "Inklusi terak", "Porositas pasti"],
+    a: 1,
+    why: "Push umum untuk GMAW (tanpa terak). Drag memberi penetrasi lebih dalam dengan manik lebih tinggi.",
+  },
+  {
+    q: "Rubrik Tes Kompetensi 4 (FCAW & GMAW) dalam RPS memberi bobot K3 sebesar…",
+    opts: ["10%", "20%", "30%", "50%"],
+    a: 1,
+    why: "K3 20%, pengaturan alat 20%, preparasi bahan 20%, teknik pengelasan 20%, hasil las 10%, penyampaian 10%.",
+  },
+];

@@ -1,0 +1,96 @@
+// Kuis modul Sambungan SMAW (RPS minggu 10–11)
+export const QUIZ_SAMBUNGAN = [
+  {
+    q: "Benda uji butt joint dari pelat 9 mm yang dilas dari satu sisi umumnya memakai alur…",
+    opts: ["Persegi (I) tanpa bevel", "V tunggal ±60°", "X (V ganda)", "U ganda"],
+    a: 1,
+    why: "Pelat 9 mm terlalu tebal untuk alur I bila harus tembus penuh dari satu sisi. Alur X lebih cocok untuk pelat yang lebih tebal dan bisa dilas dari dua sisi.",
+    std: "ISO 9692-1",
+  },
+  {
+    q: "Fungsi root face (muka akar) pada alur V adalah…",
+    opts: ["Memperindah tampilan las", "Menahan agar akar tidak jebol & mengatur penetrasi", "Menambah kekuatan tarik pelat", "Tempat menulis nomor las"],
+    a: 1,
+    why: "Root face memberi “bantalan” logam di dasar alur agar busur tidak langsung menembus (burn-through) dan penetrasi akar terkendali.",
+  },
+  {
+    q: "Celah akar terlalu kecil dengan root face tebal paling mungkin menyebabkan…",
+    opts: ["Penetrasi akar tidak tembus (ISO 6520-1 no. 402)", "Spatter berlebihan", "Retak kawah", "Undercut di capping"],
+    a: 0,
+    why: "Busur tidak mampu meleburkan root face sampai ke sisi belakang sehingga akar tidak tembus.",
+    std: "ISO 6520-1",
+  },
+  {
+    q: "Mengapa pelat tebal lebih baik memakai alur X daripada V tunggal?",
+    opts: ["Lebih mudah dibevel", "Logam las lebih sedikit & penyusutan kedua sisi saling mengimbangi", "Tidak perlu membersihkan terak", "Tidak perlu root pass"],
+    a: 1,
+    why: "Luas alur X lebih kecil untuk tebal yang sama (coba di Bevel Lab), dan pengelasan bergantian dua sisi menekan distorsi sudut.",
+  },
+  {
+    q: "Pernyataan yang BENAR tentang las ikat (tack weld) adalah…",
+    opts: [
+      "Boleh asal-asalan karena nanti tertutup las",
+      "Ikut menjadi bagian las sehingga harus bebas retak, dan ujungnya digerinda agar menyatu",
+      "Harus dibuang sebelum root pass",
+      "Selalu dibuat di tengah sambungan",
+    ],
+    a: 1,
+    why: "Las ikat yang menjadi bagian las akhir harus bermutu sama. Retak pada las ikat bisa menjalar ke las utama.",
+    std: "AWS D1.1",
+  },
+  {
+    q: "Tujuan hot pass setelah root pass adalah…",
+    opts: ["Mendinginkan root", "Melebur sisa terak di tepi root & memperkuat root", "Mengisi penuh alur", "Membuat penguat muka"],
+    a: 1,
+    why: "Hot pass dengan arus sedikit lebih tinggi melebur ulang garis terak (wagon tracks) di tepi root yang sulit dibersihkan.",
+  },
+  {
+    q: "Terak tidak dibersihkan di antara pass dapat menyebabkan…",
+    opts: ["Porositas", "Inklusi terak (ISO 6520-1 no. 301)", "Undercut", "Distorsi"],
+    a: 1,
+    why: "Terak yang tertinggal akan terperangkap di dalam logam las pass berikutnya.",
+    std: "ISO 6520-1",
+  },
+  {
+    q: "Menurut AWS D1.1, misalignment (hi-lo) butt joint dibatasi…",
+    opts: ["≤ 10 % tebal pelat tertipis, maks. 3 mm", "≤ 50 % tebal pelat", "Tidak dibatasi", "≤ 0,1 mm"],
+    a: 0,
+    why: "Batas umum D1.1 untuk sambungan butt: 10 % tebal bagian yang lebih tipis, tetapi tidak lebih dari 3 mm (1/8 in).",
+    std: "AWS D1.1",
+  },
+  {
+    q: "Presetting dalam kontrol distorsi berarti…",
+    opts: [
+      "Memanaskan elektroda sebelum dipakai",
+      "Memiringkan pelat berlawanan arah distorsi sebelum dilas",
+      "Mengatur arus sebelum mengelas",
+      "Mengencangkan klem massa",
+    ],
+    a: 1,
+    why: "Pelat diatur miring sebesar perkiraan distorsi. Setelah dilas dan menyusut, pelat kembali lurus — coba di mini-game distorsi.",
+  },
+  {
+    q: "Pada fillet multipass posisi 2F (3 pass), urutan yang benar adalah…",
+    opts: [
+      "Pass akar → pass di pelat badan → pass di pelat dasar",
+      "Pass akar → pass di pelat dasar → pass di pelat badan",
+      "Semua pass sekaligus dengan ayunan lebar",
+      "Pass di pelat badan dulu, baru akar",
+    ],
+    a: 1,
+    why: "Pass di pelat dasar dikerjakan lebih dulu agar menjadi “rak” penopang pass atas. Ini mencegah logam cair melorot (overlap) dan undercut di kaki atas.",
+  },
+  {
+    q: "Menurut AWS D1.1, bila celah akar sambungan fillet lebih dari 2 mm…",
+    opts: ["Las ditolak", "Ukuran kaki las ditambah sebesar celah (celah maks. 5 mm)", "Harus diganti alur V", "Celah diisi kawat"],
+    a: 1,
+    why: "Celah mengurangi tebal leher efektif, sehingga kaki las ditambah sebesar celah tersebut.",
+    std: "AWS D1.1",
+  },
+  {
+    q: "Lebar ayunan elektroda umumnya dibatasi sekitar…",
+    opts: ["±2,5–3 × diameter elektroda", "Selebar mungkin", "Sama dengan tebal pelat", "10 × diameter elektroda"],
+    a: 0,
+    why: "Ayunan terlalu lebar memperbesar masukan panas dan risiko kurang fusi. WPS biasanya menyebut batas lebar ayunan.",
+  },
+];

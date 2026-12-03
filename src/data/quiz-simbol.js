@@ -1,0 +1,88 @@
+// Kuis 5 (RPS minggu 7): Welding Symbol
+export const QUIZ_SIMBOL = [
+  {
+    q: "Standar AWS yang mengatur simbol las adalah…",
+    opts: ["AWS D1.1", "AWS A2.4", "AWS A5.1", "AWS B2.1"],
+    a: 1,
+    why: "AWS A2.4 = simbol las, brazing & NDT. D1.1 = kode las struktur baja, A5.1 = elektroda SMAW, B2.1 = kualifikasi prosedur.",
+    std: "AWS A2.4",
+  },
+  {
+    q: "Pada simbol AWS, segitiga fillet digambar di BAWAH garis referensi. Artinya las berada di…",
+    opts: ["Sisi lain", "Sisi panah", "Kedua sisi", "Di lapangan"],
+    a: 1,
+    why: "AWS: bawah garis = sisi panah (arrow side), atas garis = sisi lain (other side).",
+    std: "AWS A2.4",
+  },
+  {
+    q: "Pada ISO 2553 sistem A, simbol yang menempel pada garis PUTUS-PUTUS berarti las di…",
+    opts: ["Sisi panah", "Sisi lain", "Kedua sisi", "Tidak perlu dilas"],
+    a: 1,
+    why: "Garis menerus = sisi panah, garis putus-putus = sisi lain. Garis putus-putus boleh digambar di atas atau di bawah garis menerus.",
+    std: "ISO 2553",
+  },
+  {
+    q: "Lingkaran kecil di pertemuan garis panah dan garis referensi berarti…",
+    opts: ["Las titik (spot)", "Las keliling (weld all around)", "Las lapangan", "Inspeksi radiografi"],
+    a: 1,
+    why: "Lingkaran = las mengelilingi seluruh bagian, mis. padeye atau pipa yang menembus pelat.",
+  },
+  {
+    q: "Simbol bendera pada pertemuan panah dan garis referensi menunjukkan…",
+    opts: ["Las lapangan (field weld) saat pemasangan", "Las harus digerinda rata", "Las kedap air", "Las dengan proses SMAW"],
+    a: 0,
+    why: "Bendera = las dikerjakan di lokasi pemasangan/erection, bukan di bengkel.",
+  },
+  {
+    q: "Simbol fillet AWS bertuliskan “6” di kiri segitiga. Artinya…",
+    opts: ["Tebal leher 6 mm", "Ukuran kaki (leg) 6 mm", "Panjang las 6 mm", "Dilas 6 lapis"],
+    a: 1,
+    why: "AWS: angka di kiri simbol fillet = ukuran kaki. ISO menulis hurufnya: z6 (kaki) atau a4 (leher).",
+    std: "AWS A2.4",
+  },
+  {
+    q: "Pada ISO 2553, notasi fillet “a5” berarti…",
+    opts: ["Panjang kaki 5 mm", "Tebal leher 5 mm", "5 segmen las", "Sudut 5°"],
+    a: 1,
+    why: "a = tebal leher (throat), z = panjang kaki (leg). Untuk fillet berkaki sama, a ≈ 0,7 × z.",
+    std: "ISO 2553",
+  },
+  {
+    q: "Las fillet terputus AWS ditulis “50-150” di kanan simbol. Artinya…",
+    opts: [
+      "Panjang segmen 50 mm, jarak antarpusat (pitch) 150 mm",
+      "Panjang 50 mm, jarak bersih antarsegmen 150 mm",
+      "Ukuran kaki 50 mm",
+      "Las 50 kali sepanjang 150 mm",
+    ],
+    a: 0,
+    why: "AWS memakai panjang–pitch (jarak antarpusat segmen). ISO memakai n × l (e) dengan e = jarak bersih antarsegmen — jangan tertukar!",
+    std: "AWS A2.4",
+  },
+  {
+    q: "Pada simbol bevel atau J, panah harus menunjuk ke…",
+    opts: ["Pelat yang lebih tebal", "Pelat yang disiapkan (dibevel)", "Sisi yang lebih mudah dijangkau", "Bebas"],
+    a: 1,
+    why: "Karena hanya satu pelat yang dibevel, panah menunjuk pelat tersebut (garis panah dapat ditekuk bila perlu).",
+  },
+  {
+    q: "Pada ekor (tail) simbol ISO tertulis “111”. Artinya…",
+    opts: ["Las nomor 111 di welding map", "Proses SMAW (ISO 4063)", "Elektroda E111", "Ukuran 1,11 mm"],
+    a: 1,
+    why: "Ekor berisi informasi tambahan; ISO menuliskan proses dengan nomor ISO 4063 (111 = SMAW, 135 = MAG, 141 = TIG).",
+    std: "ISO 4063",
+  },
+  {
+    q: "Simbol V digambar di atas DAN di bawah garis referensi. Jenis alurnya disebut…",
+    opts: ["Alur V tunggal", "Alur X (V ganda)", "Alur K", "Alur U"],
+    a: 1,
+    why: "V di kedua sisi = alur X (double-V). Bevel di kedua sisi = alur K.",
+  },
+  {
+    q: "Pada simbol fillet AWS, kaki tegak lurus segitiga selalu digambar di…",
+    opts: ["Kanan", "Kiri", "Mengikuti arah panah", "Bebas"],
+    a: 1,
+    why: "Aturan AWS A2.4: kaki tegak lurus simbol fillet, bevel, dan J selalu di sebelah kiri, ke mana pun arah panahnya.",
+    std: "AWS A2.4",
+  },
+];

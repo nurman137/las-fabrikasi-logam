@@ -1,0 +1,25 @@
+{
+  "name": "las-fabrikasi-logam",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Web pembelajaran interaktif mata kuliah Las dan Fabrikasi Logam",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "models": "python blender/build_all.py"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21"
+  }
+}
