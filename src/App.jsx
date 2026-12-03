@@ -10,6 +10,8 @@ const Inspeksi = lazy(() => import("./modules/inspeksi/InspeksiModule.jsx"));
 const Fcaw = lazy(() => import("./modules/mig/FcawModule.jsx"));
 const Gmaw = lazy(() => import("./modules/mig/GmawModule.jsx"));
 const Gtaw = lazy(() => import("./modules/gtaw/GtawModule.jsx"));
+const K3 = lazy(() => import("./modules/k3/K3Module.jsx"));
+const Potong = lazy(() => import("./modules/potong/PotongModule.jsx"));
 const Modules = lazy(() => import("./pages/Modules.jsx"));
 const Standards = lazy(() => import("./pages/Standards.jsx"));
 const Lab = lazy(() => import("./pages/Lab.jsx"));
@@ -41,6 +43,8 @@ export default function App() {
                 <Route path="/modul/fcaw" element={<Page><Fcaw /></Page>} />
                 <Route path="/modul/gmaw" element={<Page><Gmaw /></Page>} />
                 <Route path="/modul/gtaw" element={<Page><Gtaw /></Page>} />
+                <Route path="/modul/k3" element={<Page><K3 /></Page>} />
+                <Route path="/modul/potong" element={<Page><Potong /></Page>} />
                 <Route path="/modul" element={<Page><Modules /></Page>} />
                 <Route path="/standar" element={<Page><Standards /></Page>} />
                 <Route path="*" element={<Home />} />

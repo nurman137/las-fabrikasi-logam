@@ -78,8 +78,8 @@ export const STANDARDS = {
     org: "ANSI / American Welding Society",
     what: "Standar keselamatan: APD, ventilasi asap las, pencegahan kebakaran, keselamatan listrik, dan area kerja.",
     why: "Dasar prosedur K3 bengkel las; dilengkapi peraturan K3 nasional yang berlaku.",
-    module: "smaw",
-    section: "praktik",
+    module: "k3",
+    section: "kenalan",
   },
   "aws-f2-2": {
     code: "AWS F2.2",
@@ -88,8 +88,8 @@ export const STANDARDS = {
     org: "American Welding Society",
     what: "Panduan memilih gelap kaca helm las berdasarkan proses dan arus. Untuk SMAW 60–160 A umumnya shade 10 (minimum 8).",
     why: "Busur las memancarkan UV & IR yang dapat merusak mata (arc eye) dalam hitungan detik.",
-    module: "smaw",
-    section: "praktik",
+    module: "k3",
+    section: "apd",
   },
   "bki": {
     code: "BKI Rules — Welding",
@@ -201,8 +201,38 @@ export const STANDARDS = {
     module: "gtaw",
     section: "tungsten",
   },
+  "uu-1-1970": {
+    code: "UU No. 1 Tahun 1970",
+    badge: "UU\n1/1970",
+    title: "Undang-Undang Keselamatan Kerja",
+    org: "Republik Indonesia",
+    what: "Dasar hukum keselamatan kerja di Indonesia: kewajiban pengurus menyediakan tempat kerja aman & APD, serta kewajiban tenaga kerja mematuhi syarat K3.",
+    why: "Semua peraturan K3 turunan (termasuk untuk pengelasan, listrik, dan bejana tekan) berinduk pada UU ini.",
+    module: "k3",
+    section: "kenalan",
+  },
+  "iso-45001": {
+    code: "ISO 45001",
+    badge: "ISO\n45001",
+    title: "Sistem Manajemen K3",
+    org: "International Organization for Standardization",
+    what: "Standar sistem manajemen K3: identifikasi bahaya, penilaian risiko, pengendalian (hierarki kontrol), partisipasi pekerja, dan perbaikan berkelanjutan.",
+    why: "Banyak galangan & industri fabrikasi tersertifikasi ISO 45001 (di Indonesia juga SMK3).",
+    module: "k3",
+    section: "kenalan",
+  },
+  "iso-9013": {
+    code: "ISO 9013",
+    badge: "ISO\n9013",
+    title: "Mutu Potongan Termal",
+    org: "International Organization for Standardization",
+    what: "Mengklasifikasikan permukaan potong oxy-fuel, plasma, dan laser berdasarkan toleransi ketegaklurusan/kemiringan (u) dan kekasaran (Rz5), plus toleransi ukuran.",
+    why: "Gambar kerja bisa mensyaratkan kelas mutu potong tertentu, terutama untuk tepi yang akan dilas atau dicat.",
+    module: "potong",
+    section: "simulator",
+  },
 };
 
-export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual", fcaw: "FCAW", gmaw: "GMAW", gtaw: "GTAW" };
+export const MODULE_NAMES = { smaw: "SMAW", simbol: "Welding Symbol", sambungan: "Sambungan SMAW", inspeksi: "Inspeksi Visual", fcaw: "FCAW", gmaw: "GMAW", gtaw: "GTAW", k3: "K3 Pengelasan", potong: "Pemotongan Logam" };
 
-export const STD_ORDER = ["iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637", "aws-a5-20", "aws-a5-18", "iso-14175", "aws-a5-12"];
+export const STD_ORDER = ["uu-1-1970", "iso-45001", "iso-9013", "iso-4063", "aws-a3", "iso-6947", "aws-a5-1", "iso-2560", "bki", "iso-6520", "iso-5817", "ansi-z49", "aws-f2-2", "aws-a2-4", "iso-2553", "iso-9692", "aws-d1-1", "iso-9606", "iso-17637", "aws-a5-20", "aws-a5-18", "iso-14175", "aws-a5-12"];

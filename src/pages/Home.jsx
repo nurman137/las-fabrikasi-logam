@@ -43,7 +43,8 @@ export default function Home() {
             <span className="pill">Kuis &amp; XP</span>
           </div>
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-            <Link to="/modul/smaw" className="btn primary">⚡ Mulai Modul SMAW</Link>
+            <Link to="/modul/k3" className="btn primary">🦺 Mulai dari K3</Link>
+            <Link to="/modul" className="btn">🗺️ Semua modul</Link>
             <Link to="/standar" className="btn">📚 Peta Standar</Link>
           </div>
           <div className="scroll-cue">
@@ -70,8 +71,8 @@ export default function Home() {
               <span>Kartu standar</span>
             </div>
             <div>
-              <b>{p.quiz.smaw ? `${p.quiz.smaw}/12` : "–"}</b>
-              <span>Skor terbaik kuis SMAW</span>
+              <b>{Object.keys(p.quiz).length}/9</b>
+              <span>Kuis modul dikerjakan</span>
             </div>
           </div>
           <div style={{ minWidth: 220, flex: "0 1 300px" }}>

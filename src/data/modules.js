@@ -1,7 +1,7 @@
 // Peta modul mengikuti RPS Las & Fabrikasi Logam (KP 102)
 export const MODULES = [
-  { id: "k3", week: "Minggu 1", icon: "🦺", title: "K3 Pengelasan", desc: "Bahaya & risiko, APD, prosedur keselamatan bengkel las.", cpmk: 1 },
-  { id: "potong", week: "Minggu 2–3", icon: "🔥", title: "Pemotongan Logam", desc: "Pemotongan mekanik, oxy-fuel, plasma & gouging.", cpmk: 2 },
+  { id: "k3", week: "Minggu 1", icon: "🦺", title: "K3 Pengelasan", desc: "Hazard Hunt 3D, matriks risiko, hierarki kontrol, APD & kaca filter.", cpmk: 1, live: true },
+  { id: "potong", week: "Minggu 2–3", icon: "🔥", title: "Pemotongan Logam", desc: "Set oxy-fuel 3D, jenis nyala, simulator potong, plasma & gouging.", cpmk: 2, live: true },
   { id: "smaw", week: "Minggu 4–6", icon: "⚡", title: "SMAW", desc: "Dasar pengelasan, prinsip SMAW, standar elektroda, simulasi manik las.", cpmk: "3, 4", live: true },
   { id: "simbol", week: "Minggu 7", icon: "📐", title: "Welding Symbol", desc: "Simbol las AWS A2.4 & ISO 2553, symbol builder 3D, membaca welding map kapal.", cpmk: 5, live: true },
   { id: "sambungan", week: "Minggu 10–11", icon: "🧩", title: "Sambungan SMAW", desc: "Preparasi bevel, fit-up, multipass butt & tee joint (animasi 3D), distorsi.", cpmk: 4, live: true },

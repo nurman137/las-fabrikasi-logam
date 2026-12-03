@@ -3,7 +3,8 @@
 Media pembelajaran mata kuliah **Las dan Fabrikasi Logam (KP 102)**, Program Studi Teknologi Rekayasa Konstruksi
 Perkapalan, Politeknik Negeri Batam. Isinya mengikuti RPS mata kuliah.
 
-Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4) **Welding Symbol** (minggu 7, CPMK 5), **Sambungan SMAW** (minggu 10–11, CPMK 4), **Inspeksi Visual** (minggu 12, CPMK 6), **FCAW** (minggu 13, CPMK 7), **GMAW** (minggu 14–15, CPMK 8), dan **GTAW** (minggu 16, CPMK 9).
+Semua 9 modul sesuai RPS sudah tersedia: K3 Pengelasan, Pemotongan Logam, SMAW, Welding Symbol, Sambungan SMAW,
+Inspeksi Visual, FCAW, GMAW, dan GTAW.
 
 - Animasi 3D pengelasan (busur, percikan, manik membara, terak dibersihkan)
 - Model 3D buatan Blender: rangkaian mesin las SMAW, stang las dengan animasi bongkar, elektroda cutaway,
@@ -24,6 +25,9 @@ Modul yang sudah tersedia: **SMAW** (minggu 4–6, CPMK 3 & 4) **Welding Symbol*
   dengan grafik arus, simulator CV (WFS, tegangan, CTWD, sudut, gas), troubleshooting, rubrik TK4, kuis
 - GTAW: animasi TIG dengan celup pengisi, torch TIG bisa dibongkar, tungsten berkode warna (AWS A5.12 / ISO 6848),
   menggerinda tungsten, animasi polaritas DCEN/DCEP/AC, simulator TIG, rubrik TK5, kuis
+- K3: game Hazard Hunt di bengkel 3D, matriks risiko, hierarki pengendalian, APD dress-up, pemilih kaca filter
+- Pemotongan: set oxy-fuel & torch potong 3D, simulasi jenis nyala, urutan menyalakan, simulator tepi potong,
+  prinsip plasma & bongkar torch plasma, gouging, rubrik TK1
 - Kartu standar yang bisa dikoleksi, glosarium ID↔EN, serta XP dan level (tersimpan di browser, tanpa login)
 
 ## Menjalankan
@@ -58,6 +62,8 @@ python blender/build_all.py machine         # bangun satu model saja
 | `model_defects.py` | `vt_specimen.glb` (spesimen butt joint dengan 9 cacat untuk inspeksi visual) |
 | `model_mig.py` | `mig_setup.glb` + `mig_paths.json`, `mig_gun.glb` (animasi bongkar), `wires.glb` |
 | `model_tig.py` | `tig_torch.glb` (animasi bongkar), `tungsten.glb` |
+| `model_k3.py` | `bengkel_k3.glb` (bengkel las dengan 8 bahaya) |
+| `model_cutting.py` | `oxyfuel_set.glb`, `cutting_torch.glb`, `plasma_torch.glb` (animasi bongkar) |
 | `model_procedure.py` | `butt_procedure.glb`, `tee_procedure.glb` + `procedure_steps.json` (animasi langkah pengelasan) |
 
 ## Struktur
